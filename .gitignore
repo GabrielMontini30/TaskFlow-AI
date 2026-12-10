@@ -1,0 +1,31 @@
+# Variáveis de ambiente e credenciais (nunca versionar segredos reais)
+.env
+.env.*
+*.env
+!.env.exemplo
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Caches e artefatos Python / testes
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sessões locais do Google ADK, bancos e logs
+.adk/
+**/.adk/
+*.db
+*.sqlite*
+*.log
+
+# Arquivos de IDE e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
